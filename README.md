@@ -21,8 +21,15 @@
 
 ## 📚 配套实战文档与平台入口
 
-- **IMZYW 笔记（246 页 AI 订阅排坑与 AI 视频实测独立站）**：[https://gpt.imzyw.com/](https://gpt.imzyw.com/)
-- **YWave 国内 AI 视频公开价目与算账器**（Seedance 2.6 原生 1080P ¥4.30/条 · MAGI 2.5 ¥3.50/条 · HappyWan 45s ¥3.90 起 · 无限画布 18 项原生 MCP · ¥10 起充永不过期 · 支持企业开票）：[https://ai.gptyw.pro/video.html](https://ai.gptyw.pro/video.html)
-- **YWave Global Infinite Canvas & Hosted 16-Tool MCP (EN / RU · Card / Apple Pay / 0% USDT +5% Bonus)**：[https://studio.imzyw.com/canvas](https://studio.imzyw.com/canvas)
+- **IMZYW 笔记（250 页 AI 订阅排坑与 AI 视频实测独立站）**：[https://gpt.imzyw.com/](https://gpt.imzyw.com/)
+- **YWave 国内 AI 视频公开价目与算账器**（稳定高速一口价：Seedance 2.6 Flash ¥1.90/¥2.80 · 2.6 720P ¥4.20 · 2.5 ¥2.90/¥4.10 · HappyWan 45s ¥3.90 起 · 无限画布 18 项原生 MCP · ¥10 起充永不过期 · 支持企业开票）：[https://ai.gptyw.pro/video.html](https://ai.gptyw.pro/video.html)
+- **YWave Global Infinite Canvas & Hosted 16-Tool MCP (EN / RU · $5 Trial · Card / Apple Pay · 5-Chain USDT (TRC20/BEP20/Arbitrum/Polygon/Solana) +5% Bonus)**：[https://studio.imzyw.com/canvas](https://studio.imzyw.com/canvas)
 - **YWGPT 自助订阅商城**：[https://gptyw.pro/](https://gptyw.pro/)
 - **配套开源漫剧批量分镜工作台（「一帧漫剧工坊」）**：[`yuanweizhang94-crypto/ywave-studio-kit`](https://github.com/yuanweizhang94-crypto/ywave-studio-kit)
+
+### 🔥 2027 旗舰实测指南（中 / EN / RU）
+
+- **中文｜AI 漫剧稳池高速产线 + 无限画布一键导剪映草稿（20 镜 ¥78.60 账本）**：[https://gpt.imzyw.com/guides/ai-video-stable-fast-30s-flat-rate-infinite-canvas-jianying-2027.html](https://gpt.imzyw.com/guides/ai-video-stable-fast-30s-flat-rate-infinite-canvas-jianying-2027.html)
+- **中文｜2027 三大 AI 会员安全直充避坑总表（ChatGPT / Codex / Gemini 5TB / Grok Plus）**：[https://gpt.imzyw.com/guides/chatgpt-plus-pro-gemini-5tb-grok-plus-safe-recharge-guide-2027.html](https://gpt.imzyw.com/guides/chatgpt-plus-pro-gemini-5tb-grok-plus-safe-recharge-guide-2027.html)
+- **English｜Stable & Fast Flat-Rate AI Video ($5 Trial + 5-Chain USDT +5% Bonus)**：[https://gpt.imzyw.com/guides/buy-seedance-2-6-kling-credits-5-dollar-trial-5-chain-usdt-2027.html](https://gpt.imzyw.com/guides/buy-seedance-2-6-kling-credits-5-dollar-trial-5-chain-usdt-2027.html)
+- **Русский｜Стабильный AI-видео продакшн ($5 старт + USDT 5 сетей TRC20/BEP20/Arbitrum/Polygon/Solana)**：[https://gpt.imzyw.com/guides/oplata-seedance-2-6-usdt-5-setey-probnyy-paket-5-dollarov-2027-ru.html](https://gpt.imzyw.com/guides/oplata-seedance-2-6-usdt-5-setey-probnyy-paket-5-dollarov-2027-ru.html)
